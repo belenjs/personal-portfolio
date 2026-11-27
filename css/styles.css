@@ -2,7 +2,7 @@
     /* PALETA DE COLORES */
     --principal-color: #FFFAF7;
     --color-peach: #FCE0D6;
-    --color-pink: #FCE0D6;
+    --color-pink: #F5B4CB;
     --color-coral: #FF8A65;
     --color-cherry: #A62648;
     --color-text: #30252C;
@@ -38,5 +38,54 @@ a {
     text-decoration: none;
 }
 
+/* ========= HEADER =========*/
 
+.header {
+    padding: 10px 40px;
+}
+
+.header::after {
+    content: "";
+    display: block;
+    width: 99%;
+    height: 2px;
+    background-color: var(--color-pink);
+    margin: 10px 10px;
+}
+
+.logo {
+    color: var(--color-cherry);
+    font-size: 2.6rem;
+    font-weight: bolder;
+    font-family: var(--font-details);
+}
+
+.logo span {
+    margin-left: 20px;
+    margin-right: 2px;
+}
+
+.top-nav a {
+    color: var(--color-text);
+    font-family: var(--font-headings);
+}
+
+.top-nav a:hover {
+    color: var(--color-coral);
+}
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-nav {
+    display: flex;
+    gap: 40px;
+}
+
+.top-nav li{
+    list-style: none;
+}
 
