@@ -1,0 +1,7 @@
+# Achivos de sistema operativo macOs
+.DS_Store
+
+# Settings de Visual Studio Code
+.vscode/
+
+
