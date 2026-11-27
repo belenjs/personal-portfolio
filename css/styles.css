@@ -1,0 +1,42 @@
+:root {
+    /* PALETA DE COLORES */
+    --principal-color: #FFFAF7;
+    --color-peach: #FCE0D6;
+    --color-pink: #FCE0D6;
+    --color-coral: #FF8A65;
+    --color-cherry: #A62648;
+    --color-text: #30252C;
+
+    /* FUENTES TIPOGRÁFICAS */
+    --font-base: "Manrope", sans-serif;
+    --font-headings: "Space Grotesk", sans-serif;
+    --font-details: "JetBrains Mono", monospace;
+
+    /* BORDES */
+    --border-radius: 8px;
+}
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-base);
+    background-color: var(--principal-color);
+    color: var(--color-text);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
