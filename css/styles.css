@@ -38,7 +38,24 @@ a {
     text-decoration: none;
 }
 
-/* ========= HEADER =========*/
+h1 {
+    font-family: var(--font-headings);
+    font-size: 4.2rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+/* ========= HEADER ========= */
 
 .header {
     padding: 10px 40px;
@@ -49,7 +66,7 @@ a {
     display: block;
     width: 99%;
     height: 2px;
-    background-color: var(--color-pink);
+    background-color: rgb(from var(--color-cherry) r g b / 15%);
     margin: 10px 10px;
 }
 
@@ -89,3 +106,96 @@ a {
     list-style: none;
 }
 
+/* ========= HERO ========= */
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--color-pink) 60%, var(--principal-color)) 0%,
+        color-mix(in srgb, var(--color-peach) 50%, var(--principal-color)) 50%,
+        var(--color-peach) 75%,
+        color-mix(in srgb, var(--color-coral) 40%, var(--color-peach)) 100%
+    );
+    border-radius: 24px;
+    padding: 40px 40px;
+    margin: 20px 40px;
+
+    background-image:
+        linear-gradient(
+            to right,
+            rgb(from var(--color-cherry) r g b / 5%) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            to bottom,
+            rgb(from var(--color-cherry) r g b / 5%) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            135deg,
+            #FADEE6 0%,
+            #FCECE6 50%,
+            var(--color-peach) 75%,
+            #FFCCBC 100%
+        );
+
+    background-size: 30px 30px, 30px 30px, 100% 100%;
+
+}
+
+.container-img img {
+    width: 300px;
+    border-radius: var(--border-radius);
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(100%);
+} 
+
+.container-button {
+    margin: 40px 0;
+}
+
+.surname {
+    background: linear-gradient(
+        90deg,
+        var(--color-cherry),
+        var(--color-coral)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.greeting {
+    font-size: 1rem;
+    margin-bottom: 40px;
+    color:var(--color-cherry);
+    font-family: var(--font-details);
+}
+
+.container-presentation p {
+    line-height: 1.6;
+    margin-top: 12px;
+    max-width: 480px;
+}
+
+/* ========= BOTONES ========= */
+
+.button-primary {
+    background-color: var(--color-cherry);
+    color: var(--color-peach);
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.button-primary:hover {
+    background-color: var(--color-coral);
+    color:var(--color-text);
+}
