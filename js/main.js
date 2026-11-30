@@ -213,6 +213,35 @@ function renderProjects() {
     });
 }
 
+
+// Función para las animaciones de la sección de proyectos
+function initProjectAnimations() {
+    const projectCards = document.querySelectorAll(".project-card");
+
+    if (!IntersectionObserver in window) {
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+
+                observer.unobserve(entry.target);
+            }
+        })
+    }, {
+        threshold: 0.2
+    });
+
+    projectCards.forEach((card) => {
+        card.classList.add("reveal");
+        observer.observe(card);
+    });
+}
+
 renderExperiences();
 renderSkills();
 renderProjects();
+
+initProjectAnimations();

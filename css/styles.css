@@ -732,3 +732,59 @@ p {
     margin-top: var(--space-sm);
 }
 
+/* ========= ANIMACIONES - PROYECTOS ========= */
+
+.project-card.reveal .project-visual,
+.project-card.reveal .project-info {
+    opacity: 0;
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+/* Proyectos impares */
+
+.project-card.reveal .project-visual {
+    transform: translateX(-50px);
+}
+
+.project-card.reveal .project-info {
+    transform: translateX(50px);
+}
+
+/* Proyectos pares */
+
+.project-card.reveal:nth-child(even) .project-visual {
+    transform: translateX(50px);
+}
+
+.project-card.reveal:nth-child(even) .project-info {
+    transform: translateX(-50px);
+}
+
+/* Estado visible */
+
+.project-card.reveal.is-visible .project-visual,
+.project-card.reveal.is-visible .project-info {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* ========= ACCESIBILIDAD - ANIMACIONES  ========= */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card.reveal .project-visual,
+    .project-card.reveal .project-info {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .project-visual img {
+        transition: none;
+    }
+
+    .project-visual:hover img {
+        transform: none;
+    }
+}
