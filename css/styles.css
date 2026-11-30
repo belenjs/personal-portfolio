@@ -311,9 +311,20 @@ p {
 
 .about-hobbies {
     grid-area: hobbies;
-    background-color: var(--principal-color);
-    border: 3px solid var(--color-peach);
+    border: 3px solid transparent;
+    border-radius: var(--border-radius);
     text-align: center;
+
+    background:
+        linear-gradient(
+            var(--principal-color),
+            var(--principal-color)
+        ) padding-box,
+        linear-gradient(
+            90deg,
+            var(--color-cherry),
+            var(--color-coral)
+        ) border-box;
 }
 
 .container-hobbies {
