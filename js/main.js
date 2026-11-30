@@ -55,7 +55,7 @@ function renderExperiences() {
 
         const technologiesTitle = document.createElement("h5");
         technologiesTitle.textContent = "Tecnologías y herramientas" ;
-        technologiesTitle.classList.add("experience-subttile");
+        technologiesTitle.classList.add("experience-subtitle");
 
         const technologiesContainer = document.createElement("div");
         technologiesContainer.classList.add("experience-technologies");

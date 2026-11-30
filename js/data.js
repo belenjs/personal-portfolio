@@ -108,7 +108,8 @@ export const projects = [
         imageAlt: "Captura de la página principal de SoroFest",
         technologies: [
             "HTML5",
-            "CSS3"
+            "CSS3",
+            "Java"
         ],
         demoUrl: "https://belenjs.github.io/sorofest-intermodular-daw/web/index.html",
         githubUrl: "https://github.com/belenjs/sorofest-intermodular-daw"
@@ -122,7 +123,8 @@ export const projects = [
         imageAlt: "Captura del portfolio temático de Jinx",
         technologies: [
             "HTML5",
-            "CSS3"
+            "CSS3",
+            "JavaScript"
         ],
         demoUrl: "https://belenjs.github.io/portfolio-ficticio/",
         githubUrl: "https://github.com/belenjs/portfolio-ficticio"

@@ -238,6 +238,22 @@ p {
     color:var(--color-text);
 }
 
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border: 1px solid var(--color-cherry);
+    border-radius: var(--border-radius);
+    color: var(--color-cherry);
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.button-secondary:hover {
+    background-color: var(--color-peach);
+}
+
 
 /* ========= SOBRE MÍ ========= */
 
@@ -619,3 +635,100 @@ p {
 .skill-card .tech-chip {
     background-color: var(--principal-color);
 }
+
+/* ========= PROYECTOS ========= */
+
+.container-projects {
+    display: flex;
+    flex-direction: column;
+    gap: var(--section-spacing);
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+.project-card:nth-child(even) .project-visual {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.project-card:nth-child(even) .project-info {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.project-visual {
+    border: 3px solid transparent;
+    border-radius: var(--card-radius);
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            var(--principal-color),
+            var(--principal-color)
+        ) padding-box,
+        linear-gradient(
+            135deg,
+            var(--color-cherry),
+            var(--color-coral)
+        ) border-box;
+}
+
+.project-visual img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.6s ease;
+}
+
+.project-visual:hover img {
+    transform: scale(1.05);
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.project-number {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    color: var(--color-cherry);
+    letter-spacing: 1px;
+}
+
+.project-info h4 {
+    font-size: 2.4rem;
+}
+
+.project-subtitle {
+    font-family: var(--font-headings);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--color-cherry);
+}
+
+.project-description {
+    line-height: 1.7;
+}
+
+.project-technologies {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    color: var(--color-cherry);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
