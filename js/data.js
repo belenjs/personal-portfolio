@@ -35,3 +35,65 @@ export const experiences = [
         ]
     }
 ]
+
+export const skills = [
+    {
+        id: 1,
+        category: "Frontend",
+        icon: "assets/icons/code-xml.svg",
+        description: "Diseño, interactividad y experiencia de usuario.",
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Figma",
+            "Sass"
+        ]
+    },
+
+    {
+        id: 2,
+        category: "Backend",
+        icon: "assets/icons/braces.svg",
+        description: "Lógica y desarrollo del lado del servidor.",
+        technologies: [
+            "Java",
+            "PHP",
+            "Node.js",
+            "Express"
+        ]
+    },
+
+    {
+        id: 3,
+        category: "Bases de datos",
+        icon: "assets/icons/database.svg",
+        description: "Modelado y gestión de información.",
+        technologies: [
+            "SQL",
+            "PostgreSQL",
+            "phpMyAdmin",
+            "MariaDB",
+            "Supabase"
+        ]
+    },
+
+      {
+        id: 4,
+        category: "Herramientas y calidad",
+        icon: "assets/icons/square-terminal.svg",
+        description: "Construir, colaborar y mejorar.",
+        technologies: [
+            "Git",
+            "GitHub",
+            "Docker",
+            "Playwright",
+            "Biome",
+            "Prettier",
+            "Kanban",
+            "Linux",
+            "Visual Studio Code",
+            "IntelliJ IDEA"
+        ]
+    }
+];

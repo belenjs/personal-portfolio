@@ -1,6 +1,8 @@
 import { experiences } from "./data.js";
+import { skills } from "./data.js";
 
 const experienceContainer = document.getElementById("container-experience");
+const skillsContainer = document.getElementById("container-skills");
 
 // Función para renderizar las tarjetas de experiencia personal
 function renderExperiences() {
@@ -81,4 +83,56 @@ function renderExperiences() {
     });
 }
 
+
+// Función para renderizar la sección de habilidades para el stack tecnológico
+function renderSkills() {
+    skills.forEach((skill) => {
+        const card = document.createElement("article");
+        card.classList.add("skill-card");
+
+        const header = document.createElement("div");
+        header.classList.add("skill-header");
+
+        
+    
+        const icon = document.createElement("img");
+        icon.src = skill.icon;
+        icon.alt = "";
+
+        const number = document.createElement("span");
+        number.classList.add("skill-number");
+        number.textContent = `// ${String(skill.id).padStart(2, "0")}`;
+
+        header.append(icon, number);
+
+        const category = document.createElement("h4");
+        category.textContent = skill.category;
+
+        const description = document.createElement("p");
+        description.classList.add("skill-description");
+        description.textContent = skill.description;
+
+        const technologies = document.createElement("div");
+        technologies.classList.add("skill-technologies");
+
+        skill.technologies.forEach((technology) => {
+            const chip = document.createElement("span");
+            chip.classList.add("tech-chip");
+            chip.textContent = technology;
+
+            technologies.appendChild(chip);
+        });
+
+        card.append(
+            header, 
+            category,
+            description,
+            technologies
+        );
+        skillsContainer.appendChild(card);
+
+    });
+}
+
 renderExperiences();
+renderSkills();
