@@ -1,1 +1,3 @@
-import { experience } from "./data";
+import { experiences } from "./data.js";
+
+console.log(experiences);
