@@ -49,6 +49,12 @@ h2 {
 
 h3 {
     font-size: 1.8rem;
+    font-family: var(--font-details);
+}
+
+h4 {
+    font-size: 1.4rem;
+    font-family: var(--font-headings);
 }
 
 p {
@@ -114,13 +120,6 @@ p {
     gap: 300px;
     align-items: center;
 
-    background: linear-gradient(
-        135deg,
-        color-mix(in srgb, var(--color-pink) 60%, var(--principal-color)) 0%,
-        color-mix(in srgb, var(--color-peach) 50%, var(--principal-color)) 50%,
-        var(--color-peach) 75%,
-        color-mix(in srgb, var(--color-coral) 40%, var(--color-peach)) 100%
-    );
     border-radius: 24px;
     padding: 40px 40px;
     margin: 20px 40px;
@@ -199,3 +198,113 @@ p {
     background-color: var(--color-coral);
     color:var(--color-text);
 }
+
+
+/* ========= SOBRE MÍ ========= */
+
+.sobre-mi {
+    padding: 10px 40px;
+    margin-top: 40px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-areas: 
+        "description quote"
+        "hobbies hobbies";
+    gap: 20px;
+}
+
+.about-description,
+.about-quote,
+.about-hobbies {
+    padding: 20px;
+    border-radius: var(--border-radius);
+}
+
+.about-description {
+    grid-area: description;
+    background-color: var(--principal-color);
+}
+
+.about-description p {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.about-description p:last-child {
+    margin-bottom: 0;
+}
+
+.about-quote {
+    grid-area: quote;
+    background-color: var(--color-peach);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    color: var(--color-cherry);
+    font-weight: bold;
+}
+
+.about-quote blockquote {
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    text-align: center;
+    
+}
+
+.about-quote p {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.about-quote img {
+    width: 40px;
+    height: 40px;
+}
+
+.about-hobbies {
+    grid-area: hobbies;
+    background-color: var(--principal-color);
+    border: 3px solid var(--color-peach);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.container-hobbies {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+
+.container-hobbies > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.container-hobbies img {
+    width: 32px;
+    height: 32px;
+}
+
+.container-hobbies p {
+    margin: 0;
+    font-weight: 500;
+    text-align: center;
+    color: var(--color-cherry);
+}
+
+
+
+
