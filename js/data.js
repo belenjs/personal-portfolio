@@ -97,3 +97,34 @@ export const skills = [
         ]
     }
 ];
+
+export const projects = [
+    {
+        id: 1,
+        title: "SoroFest",
+        subtitle: "Web de un festival de música",
+        description: "Diseño y desarrollo de una web multipágina para un festival de música ficticio. El proyecto incluye cartel de artistas, horarios, información del evento y venta de entradas simulada, cuidando la identidad visual y la organización del contenido.",
+        image: "assets/images/sorofest.webp",
+        imageAlt: "Captura de la página principal de SoroFest",
+        technologies: [
+            "HTML5",
+            "CSS3"
+        ],
+        demoUrl: "https://belenjs.github.io/sorofest-intermodular-daw/web/index.html",
+        githubUrl: "https://github.com/belenjs/sorofest-intermodular-daw"
+    },
+    {
+        id: 2,
+        title: "Jinx Portfolio",
+        subtitle: "Portfolio temático",
+        description: "Diseño y desarrollo de un portfolio ficticio inspirado en Jinx, personaje del universo de Arcane. Un proyecto centrado en la creatividad, la identidad visual, las composiciones CSS y la adaptación a diferentes tamaños de pantalla.",
+        image: "assets/images/jinx-portfolio.webp",
+        imageAlt: "Captura del portfolio temático de Jinx",
+        technologies: [
+            "HTML5",
+            "CSS3"
+        ],
+        demoUrl: "https://belenjs.github.io/portfolio-ficticio/",
+        githubUrl: "https://github.com/belenjs/portfolio-ficticio"
+    }
+];

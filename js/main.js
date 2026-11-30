@@ -1,8 +1,9 @@
-import { experiences } from "./data.js";
-import { skills } from "./data.js";
+import { experiences, skills, projects } from "./data.js";
+
 
 const experienceContainer = document.getElementById("container-experience");
 const skillsContainer = document.getElementById("container-skills");
+const projectsContainer = document.getElementById("container-projects");
 
 // Función para renderizar las tarjetas de experiencia personal
 function renderExperiences() {
@@ -134,5 +135,84 @@ function renderSkills() {
     });
 }
 
+
+// Función para renderizar los projectos realizados
+function renderProjects() {
+    projects.forEach((project) => {
+        const card = document.createElement("article");
+        card.classList.add("project-card");
+
+        const visual = document.createElement("div");
+        visual.classList.add("project-visual");
+
+        const image = document.createElement("img");
+        image.src = project.image;
+        image.alt = project.imageAlt;
+        image.loading = "lazy";
+
+        visual.appendChild(image);
+
+        const info = document.createElement("div");
+        info.classList.add("project-info");
+
+        const number = document.createElement("span");
+        number.classList.add("project-number");
+        number.textContent = `// PROJECT_${String(project.id).padStart(2, "0")}`;
+
+        const title = document.createElement("h4");
+        title.textContent = project.title;
+
+        const subtitle = document.createElement("p");
+        subtitle.classList.add("project-subtitle");
+        subtitle.textContent = project.subtitle;
+
+        const description = document.createElement("p");
+        description.classList.add("project-description");
+        description.textContent = project.description;
+
+        const technologies = document.createElement("p");
+        technologies.classList.add("project-technologies");
+        technologies.textContent = project.technologies.join(" / ");
+
+        const links = document.createElement("div");
+        links.classList.add("project-links");
+
+        if (project.demoUrl) {
+            const demoLink = document.createElement("a");
+            demoLink.classList.add("button-primary");
+            demoLink.href = project.demoUrl;
+            demoLink.textContent = "Ver proyecto";
+            demoLink.target = "_blank";
+            demoLink.rel = "noopener noreferrer";
+
+            links.appendChild(demoLink);
+        }
+
+        if (project.githubUrl) {
+            const githubLink = document.createElement("a");
+            githubLink.classList.add("button-secondary");
+            githubLink.href = project.githubUrl;
+            githubLink.textContent = "GitHub";
+            githubLink.target = "_blank";
+            githubLink.rel = "noopener noreferrer";
+
+            links.appendChild(githubLink);
+        }
+
+        info.append(
+            number,
+            title,
+            subtitle,
+            description,
+            technologies,
+            links
+        );
+
+        card.append(visual, info);
+        projectsContainer.appendChild(card);
+    });
+}
+
 renderExperiences();
 renderSkills();
+renderProjects();
