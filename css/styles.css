@@ -110,8 +110,8 @@ p {
 
 .hero-container {
     display: flex;
-    justify-content: space-between;
-    gap: 20px;
+    justify-content: center;
+    gap: 300px;
     align-items: center;
 
     background: linear-gradient(
@@ -149,7 +149,7 @@ p {
 }
 
 .container-img img {
-    width: 300px;
+    width: 400px;
     border-radius: var(--border-radius);
     max-width: 100%;
     height: auto;
