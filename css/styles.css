@@ -112,13 +112,20 @@ p {
 .logo {
     color: var(--color-cherry);
     font-size: 2.6rem;
-    font-weight: bolder;
+    font-weight: bold;
     font-family: var(--font-details);
+    display: inline-flex;
+    align-items: center;
 }
 
-.logo span {
-    margin-left: 20px;
-    margin-right: 2px;
+.logo-increment {
+    color: var(--color-coral);
+    letter-spacing: 1px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .logo-increment {
+    transform: translateY(-5px);
 }
 
 .top-nav a {
