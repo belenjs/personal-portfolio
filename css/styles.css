@@ -533,3 +533,89 @@ p {
 .reference-info a:hover {
     text-decoration: underline;
 }
+
+
+/* ========= STACK TECNOLÓGICO ========= */
+
+.container-skills {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--container-gap);
+}
+
+.skill-card:nth-child(1),
+.skill-card:nth-child(4) {
+    grid-column: span 3;
+}
+
+.skill-card:nth-child(2),
+.skill-card:nth-child(3) {
+    grid-column: span 2;
+}
+
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    padding: var(--card-padding);
+    border-radius: var(--card-radius);
+    border: 1px solid var(--color-border);
+    background-color: var(--principal-color);
+
+    transition: transform 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px
+        rgb(from var(--color-cherry) r g b / 10%);
+    border-color: var(--color-cherry);
+}
+
+.skill-card:nth-child(1) {
+    background-color: rgb(from var(--color-coral) r g b / 60%);
+}
+
+.skill-card:nth-child(4) {
+    background-color: rgb(from var(--color-pink) r g b / 60%);
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skill-header img {
+    width: 40px;
+    height: 40px;
+}
+
+.skill-number {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    color: var(--color-cherry);
+}
+
+.skill-card h4 {
+    font-size: 1.6rem;
+}
+
+.skill-description {
+    line-height: 1.6;
+}
+
+.skill-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    margin-top: auto;
+    padding-top: var(--space-sm);
+}
+
+.skill-card .tech-chip {
+    background-color: var(--principal-color);
+}
