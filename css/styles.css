@@ -386,3 +386,139 @@ p {
     border-radius: 50%;
     background-color: var(--color-cherry);
 }
+
+.experience-dates {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    color: var(--color-cherry);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.experience-card h4 {
+    font-size: 1.8rem;
+}
+
+.experience-company {
+    font-family: var(--font-headings);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-cherry);
+}
+
+.experience-description {
+    line-height: 1.7;
+}
+
+.experience-subtitle {
+    font-family: var(--font-headings);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: var(--space-sm);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
+}
+
+.experience-tasks,
+.experience-achievements {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.experience-tasks li,
+.experience-achievements li {
+    position: relative;
+    padding-left: var(--space-md);
+    line-height: 1.7;
+}
+
+.experience-tasks li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: var(--color-cherry);
+    font-weight: bold;
+}
+
+.experience-achievements li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-cherry);
+    font-weight: bold;
+}
+
+.experience-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+}
+
+.tech-chip {
+    background-color: var(--color-peach);
+    color: var(--color-cherry);
+    border: 1px solid var(--color-border);
+    border-radius: 50px;
+    padding: var(--space-xs) var(--space-sm);
+    font-family: var(--font-details);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.professional-reference {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+
+    margin-top: var(--container-gap);
+    padding: var(--card-padding);
+    border-radius: var(--card-radius);
+    background-color: var(--color-peach);
+}
+
+.reference-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background-color: var(--principal-color);
+}
+
+.reference-icon img {
+    width: 32px;
+    height: 32px;
+}
+
+.reference-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.reference-info h4 {
+    font-family: var(--font-details);
+    font-size: 0.85rem;
+    color: var(--color-cherry);
+    text-transform: uppercase;
+}
+
+.reference-name {
+    font-family: var(--font-headings);
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.reference-info a {
+    color: var(--color-cherry);
+    overflow-wrap: anywhere;
+}
+
+.reference-info a:hover {
+    text-decoration: underline;
+}
