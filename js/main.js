@@ -50,18 +50,34 @@ function renderExperiences() {
             achievementsList.appendChild(li);   
         })
 
-        card.appendChild(dates);
-        card.appendChild(position);
-        card.appendChild(company);
-        card.appendChild(description);
-        card.appendChild(taskTitle);
-        card.appendChild(taskList);
-        card.appendChild(achievementsTitle);
-        card.appendChild(achievementsList);
+        const technologiesTitle = document.createElement("h5");
+        technologiesTitle.textContent = "Tecnologías y herramientas" ;
+        technologiesTitle.classList.add("experience-subttile");
 
-        experienceContainer.appendChild(card);
+        const technologiesContainer = document.createElement("div");
+        technologiesContainer.classList.add("experience-technologies");
+        experience.technologies.forEach((technology) => {
+            const span = document.createElement("span");
+            span.classList.add("tech-chip");
+            span.textContent = technology;
 
-        
+            technologiesContainer.appendChild(span);
+        })
+
+        card.append(
+            dates,
+            position,
+            company,
+            description,
+            taskTitle,
+            taskList,
+            achievementsTitle,
+            achievementsList,
+            technologiesTitle,
+            technologiesContainer
+        );
+
+        experienceContainer.appendChild(card);       
     });
 }
 
