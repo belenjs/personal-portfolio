@@ -12,8 +12,25 @@
     --font-headings: "Space Grotesk", sans-serif;
     --font-details: "JetBrains Mono", monospace;
 
+    /* ESPACIADO */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 40px;
+    --space-xxl: 64px;
+
+    /* DISTRIBUCIÓN */
+    --page-padding: 40px;
+    --section-spacing: 64px;
+    --card-padding: 32px;
+    --container-gap: 24px;
+    --max-width: 1440px;
+
     /* BORDES */
     --border-radius: 8px;
+    --card-radius: 24px;
+    --color-border: rgb(from var(--color-cherry) r g b / 15%);
 }
 
 /* ESTILOS GENERALES */
@@ -32,6 +49,20 @@ body {
     font-family: var(--font-base);
     background-color: var(--principal-color);
     color: var(--color-text);
+}
+
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--page-padding);
+}
+
+main > section + section {
+    margin-top: var(--section-spacing);
+}
+
+main > section > h3 {
+    margin-bottom: var(--space-md);
 }
 
 a {
@@ -64,16 +95,18 @@ p {
 /* ========= HEADER ========= */
 
 .header {
-    padding: 10px 40px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-sm) var(--page-padding);
 }
 
 .header::after {
     content: "";
     display: block;
-    width: 99%;
+    width: 100%;
     height: 2px;
-    background-color: rgb(from var(--color-cherry) r g b / 15%);
-    margin: 10px 10px;
+    background-color: var(--color-border);
+    margin-top: var(--space-sm);
 }
 
 .logo {
@@ -105,7 +138,7 @@ p {
 
 .top-nav {
     display: flex;
-    gap: 40px;
+    gap: var(--space-xl);
 }
 
 .top-nav li{
@@ -117,12 +150,12 @@ p {
 .hero-container {
     display: flex;
     justify-content: center;
-    gap: 300px;
     align-items: center;
+    gap: clamp(32px, 8vw, 150px);
 
-    border-radius: 24px;
-    padding: 40px 40px;
-    margin: 20px 40px;
+    border-radius: var(--card-radius);
+    padding: var(--space-xl);
+    margin: 0;
 
     background-image:
         linear-gradient(
@@ -148,6 +181,7 @@ p {
 }
 
 .container-img img {
+    display: block;
     width: 400px;
     border-radius: var(--border-radius);
     max-width: 100%;
@@ -156,7 +190,7 @@ p {
 } 
 
 .container-button {
-    margin: 40px 0;
+    margin: var(--space-lg);
 }
 
 .surname {
@@ -179,8 +213,13 @@ p {
 
 .container-presentation p {
     line-height: 1.6;
-    margin-top: 12px;
+    margin-top: var(--space-sm);
     max-width: 480px;
+}
+
+.container-presentation .greeting {
+    margin-top: 0;
+    margin-bottom: var(--space-lg);
 }
 
 /* ========= BOTONES ========= */
@@ -202,25 +241,25 @@ p {
 
 /* ========= SOBRE MÍ ========= */
 
-.sobre-mi {
-    padding: 10px 40px;
-    margin-top: 40px;
-}
-
 .about-container {
     display: grid;
     grid-template-columns: 3fr 2fr;
     grid-template-areas: 
         "description quote"
         "hobbies hobbies";
-    gap: 20px;
+    gap: var(--container-gap);
 }
 
 .about-description,
 .about-quote,
 .about-hobbies {
-    padding: 20px;
+    padding: var(--card-padding);
     border-radius: var(--border-radius);
+}
+
+.about-description h4,
+.about-hobbies h4 {
+    margin-bottom: var(--space-md);
 }
 
 .about-description {
@@ -244,7 +283,7 @@ p {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: var(--space-md);
 
     color: var(--color-cherry);
     font-weight: bold;
@@ -275,7 +314,6 @@ p {
     background-color: var(--principal-color);
     border: 3px solid var(--color-peach);
     text-align: center;
-    margin-bottom: 40px;
 }
 
 .container-hobbies {
@@ -283,14 +321,14 @@ p {
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
-    gap: 20px;
+    gap: var(--space-md);
 }
 
 .container-hobbies > div {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: var(--space-sm);
 }
 
 .container-hobbies img {
@@ -306,5 +344,45 @@ p {
 }
 
 
+/* ========= EXPERIENCIA ========= */
 
+.container-experience {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--container-gap);
+    padding-left: var(--space-lg);
+}
 
+.experience-card {
+    position: relative;
+    background-color: var(--principal-color);
+    border: 1px solid var(--color-cherry);
+    border-radius: var(--card-radius);
+    padding: var(--card-padding);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.container-experience::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 7px;
+    width: 2px;
+    background-color: var(--color-cherry);
+    opacity: 0.3;
+}
+
+.experience-card::before {
+    content: "";
+    position: absolute;
+    top: var(--card-padding);
+    left: -32px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--color-cherry);
+}
