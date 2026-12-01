@@ -137,8 +137,11 @@ No requiere instalación de dependencias ni proceso de compilación.
 
 ## Despliegue
 
-El proyecto está preparado para su despliegue como sitio web
-estático en Render.
+El portfolio está desplegado en Render como Static Site, sin necesidad de servidor backend, instalación de dependencias ni proceso de compilación.
+- **Plataforma:** Render.
+- **Tipo de servicio:** Static Site.
+- **Rama de producción:** main.
+- **URL pública**: https://belen-jimenez-portfolio.onrender.com
 
 
 ## Autora
