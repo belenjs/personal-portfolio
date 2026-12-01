@@ -1152,6 +1152,50 @@ p {
     .reference-info a {
         overflow-wrap: anywhere;
     }
+
+    .container-skills {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skill-card:nth-child(n) {
+        grid-column: span 1;
+    }
+
+    .skill-card {
+        min-width: 0;
+        gap: var(--space-sm);
+    }
+
+    .skill-header img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .skill-number {
+        font-size: 0.75rem;
+    }
+
+    .skill-card h4 {
+        font-size: 1.4rem;
+    }
+
+    .skill-technologies {
+        padding-top: var(--space-xs);
+    }
+
+    .skill-card .tech-chip {
+        font-size: 0.75rem;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (hover: none) {
+    .skill-card:hover {
+        transform: none;
+        box-shadow: none;
+        border-color: var(--color-border);
+    }
 }
 
 @keyframes menu-appear {
