@@ -301,7 +301,7 @@ p {
 
 .about-quote {
     grid-area: quote;
-    background-color: var(--color-peach);
+    background-color: var(--color-pink);
     display: flex;
     flex-direction: column;
     justify-content: center;
