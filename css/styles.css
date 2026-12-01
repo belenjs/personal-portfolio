@@ -331,6 +331,7 @@ p {
 .about-description h4,
 .about-hobbies h4 {
     margin-bottom: var(--space-md);
+    line-height: 1.4;
 }
 
 .about-description {
@@ -339,8 +340,10 @@ p {
 }
 
 .about-description p {
-    margin-bottom: 1rem;
+    font-size: 1rem;
     line-height: 1.7;
+    margin-bottom: var(--space-sm);
+    text-align: left;
 }
 
 .about-description p:last-child {
@@ -834,6 +837,12 @@ p {
     color: var(--color-cherry);
     font-size: 0.8rem;
     
+}
+
+.contact-container span {
+    color: var(--color-cherry-dark);
+    font-family: var(--font-details);
+    font-weight: bold;
 }
 
 
