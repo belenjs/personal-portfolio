@@ -143,13 +143,14 @@ p {
     align-items: center;
 }
 
-.top-nav {
+.nav-links {
     display: flex;
     gap: var(--space-xl);
+    list-style: none;
 }
 
-.top-nav li{
-    list-style: none;
+.menu-toggle {
+    display: none;
 }
 
 /* ========= HERO ========= */
@@ -924,6 +925,105 @@ p {
 }
 
 
+/* ========= MEDIA QUERIES ========= */
+
+/* ========= MEDIA QUERIES - MÓVILES ========= */
+
+@media (max-width: 768px) {
+
+    :root {
+        --page-padding: 16px;
+        --section-spacing: 40px;
+        --card-padding: 24px;
+        --container-gap: 16px;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        font-size: 1.2rem;
+    }
+
+    .container-header {
+        flex-wrap: wrap;
+    }
+
+    .header .logo {
+        font-size: 2rem;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        background-color: var(--color-peach);
+        border: 1px solid var(--color-border);
+        border-radius: var(--border-radius);
+        cursor: pointer;
+    }
+
+    .menu-toggle img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .top-nav {
+        display: none;
+        width: 100%;
+        margin-top: var(--space-sm);
+    }
+
+    .top-nav.is-open {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: var(--space-xs);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 16px;
+        border-radius: var(--border-radius);
+    }
+
+    .nav-links a:hover {
+        background-color: var(--color-peach);
+        color: var(--color-cherry);
+    }
+
+    .top-nav.is-open {
+        display: block;
+        animation: menu-appear 0.35s ease both;
+    }
+}
+
+@keyframes menu-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
 
 /* ========= ANIMACIONES ========= */
 
@@ -962,6 +1062,10 @@ p {
     opacity: 1;
     transform: translateX(0);
 }
+
+
+
+
 
 /* ========= ANIMACIONES - CONTACTO ========= */
 @keyframes contact-gradient {
@@ -1036,5 +1140,9 @@ p {
 
     .back-to-top:hover {
         transform: none;
+    }
+
+    .top-nav.is-open {
+        animation: none;
     }
 }

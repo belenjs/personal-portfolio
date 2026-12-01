@@ -29,12 +29,24 @@
             <a href="#inicio" class="logo" aria-label="Ir al inicio">
             bj<span class="logo-increment">++</span>
         </a>
-        <nav class="top-nav" aria-label="Navegación principal">
+
+        <button class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="main-nav">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
+
+        <nav class="top-nav" id="main-nav" aria-label="Navegación principal">
             <!-- ENLACES DE NAVEGACIÓN <-->
-            <li><a href="#sobre-mi">Sobre mí</a></li>
-            <li><a href="#experiencia">Experiencia</a></li>
-            <li><a href="#proyectos">Proyectos</a></li>
-            <li><a href="#contacto">Contacto</a></li>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
         </nav>
         </div>
         

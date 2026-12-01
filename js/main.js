@@ -240,8 +240,65 @@ function initProjectAnimations() {
     });
 }
 
+
+// Función para seleccionar los elementos del DOM
+
+function initMobileMenu() {
+    const menuToggle = document.getElementById("menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+    const menuIcon = menuToggle.querySelector("img");
+    const navLinks = mainNav.querySelectorAll("a");
+
+    function setMenuState(isOpen) {
+        mainNav.classList.toggle("is-open", isOpen);
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Cerrar menú" : "Abrir menú"
+        );
+
+        menuIcon.src = isOpen
+            ? "assets/icons/x.svg"
+            : "assets/icons/menu.svg";
+    }
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.contains("is-open");
+
+        setMenuState(!isOpen);
+    });
+
+    navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+            setMenuState(false);
+        });
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (
+            event.key === "Escape" &&
+            mainNav.classList.contains("is-open")
+        ) {
+            setMenuState(false);
+            menuToggle.focus();
+        }
+    });
+
+    const mobileBreakpoint = window.matchMedia("(max-width: 768px)");
+
+    mobileBreakpoint.addEventListener("change", (event) => {
+        if (!event.matches) {
+            setMenuState(false);
+        }
+    });
+}
+
 renderExperiences();
 renderSkills();
 renderProjects();
 
 initProjectAnimations();
+
+initMobileMenu();
