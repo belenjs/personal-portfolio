@@ -1048,6 +1048,73 @@ p {
     .top-nav a {
         font-size: 0.95rem;
     }
+
+    .hero-container {
+        gap: var(--space-lg);
+        padding: var(--space-lg);
+    }
+
+    .container-presentation {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .container-presentation h1 {
+        font-size: clamp(2.6rem, 4.5vw, 3.4rem);
+    }
+
+    .container-presentation h2 {
+        font-size: 1.7rem;
+    }
+
+    .container-img {
+        flex: 0 0 35%;
+    }
+
+    .container-img img {
+        width: 100%;
+    }
+
+    .container-button {
+        margin: var(--space-md) 0 0;
+    }
+
+    .about-container {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    .about-quote blockquote {
+        font-size: 1.5rem;
+    }
+
+    .about-quote img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .container-hobbies {
+        gap: var(--space-sm);
+    }
+
+    .container-hobbies p {
+        font-size: 0.9rem;
+    }
+
+    .experience-card h4 {
+        font-size: 1.6rem;
+    }
+
+    .experience-company {
+        font-size: 1.1rem;
+    }
+
+    .reference-info {
+        min-width: 0;
+    }
+
+    .reference-info a {
+        overflow-wrap: anywhere;
+    }
 }
 
 
