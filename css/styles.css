@@ -834,6 +834,97 @@ p {
 }
 
 
+/* ========= FOOTER ========= */
+
+.footer {
+    max-width: var(--max-width);
+    margin: var(--section-spacing) auto 0;
+    padding: 0 var(--page-padding);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns:  1fr 2fr 1fr;
+    align-items: center;
+}
+
+.footer::before {
+    content: "";
+    display: block;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        var(--color-cherry),
+        var(--color-coral)
+    );
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    gap: var(--container-gap);
+    padding: var(--space-lg) 0;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-xs);
+}
+
+.footer-brand .logo {
+    font-size: 1.8rem;
+}
+
+.footer-brand p {
+    font-size: 0.8rem;
+}
+
+.footer-message {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    text-align: center;
+}
+
+.footer-message p {
+    font-size: 0.9rem;
+}
+
+.footer-message .footer-code {
+    font-family: var(--font-details);
+    color: var(--color-cherry);
+    font-size: 0.75rem;
+}
+
+.back-to-top {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--border-radius);
+    background-color: var(--color-peach);
+    border: 1px solid var(--color-border);
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.back-to-top img {
+    width: 24px;
+    height: 24px;
+}
+
+.back-to-top:hover {
+    background-color: var(--color-pink);
+    transform: translateY(-5px);
+}
+
+
+
 /* ========= ANIMACIONES ========= */
 
 /* ========= ANIMACIONES - PROYECTOS ========= */
@@ -936,6 +1027,14 @@ p {
     }
 
     .button-gradient:hover {
+        transform: none;
+    }
+
+     .back-to-top {
+        transition: none;
+    }
+
+    .back-to-top:hover {
         transform: none;
     }
 }

@@ -24,7 +24,7 @@
     <script type="module" src="js/main.js"></script>
 </head>
 <body>
-    <header class="header">
+    <header class="header" id="inicio">
         <div class="container-header">
             <a href="#inicio" class="logo" aria-label="Ir al inicio">
             bj<span class="logo-increment">++</span>
@@ -233,15 +233,29 @@
     </main>
 
     <footer class="footer">
-            <div class="container-footer">
-                <div class="logo-footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <a href="#inicio" class="logo">
                     bj<span class="logo-increment">++</span>
-                </div>
-                <div class="description-footer">
-                    <p>Diseñado y desarrollado por Belén Jiménez.</p>
-                    <p>2026</p>
-                </div>
+                </a>
+                <p>© 2026 Belén Jiménez</p>
             </div>
-         </footer>
+
+            <div class="footer-message">
+                <p>Diseñado y desarrollado con curiosidad y mimo.</p>
+                <p class="footer-code">
+                    Process finished with exit code 0
+                </p>
+            </div>
+
+            <a href="#inicio"
+                class="back-to-top"
+                aria-label="Volver al inicio">
+                <img src="assets/icons/arrow-up.svg" alt="">
+            </a>
+
+        </div>
+    </footer>
 </body>
 </html>
