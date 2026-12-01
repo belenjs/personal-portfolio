@@ -1055,39 +1055,103 @@ p {
         width: 100%;
     }
 
-    /* SOBRE MÍ - MOBILE */
+    .about-container {
+        grid-template-columns: minmax(0, 1fr);
 
-.about-container {
-    grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "description"
+            "quote"
+            "hobbies";
+    }
 
-    grid-template-areas:
-        "description"
-        "quote"
-        "hobbies";
-}
+    .about-quote blockquote {
+        font-size: 1.4rem;
+    }
 
-.about-quote blockquote {
-    font-size: 1.4rem;
-}
+    .about-quote img {
+        width: 32px;
+        height: 32px;
+    }
 
-.about-quote img {
-    width: 32px;
-    height: 32px;
-}
+    .container-hobbies {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-md);
+    }
 
-.container-hobbies {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-md);
-}
+    .container-hobbies > div {
+        gap: var(--space-xs);
+    }
 
-.container-hobbies > div {
-    gap: var(--space-xs);
-}
+    .container-hobbies p {
+        font-size: 0.9rem;
+    }
 
-.container-hobbies p {
-    font-size: 0.9rem;
-}
+    .container-experience {
+        padding-left: var(--space-md);
+    }
+
+    .container-experience::before {
+        left: 5px;
+    }
+
+    .experience-card {
+        min-width: 0;
+        padding: var(--space-sm);
+    }   
+
+    .experience-card::before {
+        width: 12px;
+        height: 12px;
+        left: -24px;
+        top: var(--space-md);
+    }
+
+    .experience-card h4 {
+        font-size: 1.4rem;
+    }
+
+    .experience-dates {
+        font-size: 0.75rem;
+        letter-spacing: 0;
+    }
+
+    .experience-company {
+        font-size: 1.1rem;
+    }
+
+    .experience-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .experience-card .tech-chip {
+        font-size: 0.75rem;
+    }
+
+    .professional-reference {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-sm);
+    }
+
+    .reference-icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .reference-icon img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .reference-info {
+        min-width: 0;
+        align-items: center;
+    }
+
+    .reference-info a {
+        overflow-wrap: anywhere;
+    }
 }
 
 @keyframes menu-appear {
