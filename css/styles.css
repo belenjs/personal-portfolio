@@ -1009,6 +1009,85 @@ p {
         display: block;
         animation: menu-appear 0.35s ease both;
     }
+
+
+    .hero-container {
+        flex-direction: column;
+        gap: var(--space-lg);
+        padding: var(--card-padding);
+        background-size: 20px 20px, 20px 20px, 100% 100%;
+    }
+
+    .container-presentation {
+        width: 100%;
+        text-align: center;
+    }
+
+    .container-presentation h1 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+        line-height: 1.2;
+    }
+
+    .container-presentation h2 {
+        font-size: 1.5rem;
+        margin-top: var(--space-xs);
+    }
+
+    .container-presentation .greeting {
+        font-size: 0.8rem;
+        margin-bottom: var(--space-md);
+    }
+
+    .container-presentation p {
+        margin-inline: auto;
+    }
+
+    .container-button {
+        margin: var(--space-md) 0 0;
+    }
+
+    .container-img {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .container-img img {
+        width: 100%;
+    }
+
+    /* SOBRE MÍ - MOBILE */
+
+.about-container {
+    grid-template-columns: minmax(0, 1fr);
+
+    grid-template-areas:
+        "description"
+        "quote"
+        "hobbies";
+}
+
+.about-quote blockquote {
+    font-size: 1.4rem;
+}
+
+.about-quote img {
+    width: 32px;
+    height: 32px;
+}
+
+.container-hobbies {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+.container-hobbies > div {
+    gap: var(--space-xs);
+}
+
+.container-hobbies p {
+    font-size: 0.9rem;
+}
 }
 
 @keyframes menu-appear {
