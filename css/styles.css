@@ -1115,6 +1115,84 @@ p {
     .reference-info a {
         overflow-wrap: anywhere;
     }
+
+    .container-skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skill-card:nth-child(n) {
+        grid-column: span 1;
+    }
+
+    .skill-card {
+        min-width: 0;
+    }
+
+    .skill-card h4 {
+        font-size: 1.4rem;
+    }
+
+    .skill-header img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .skill-card .tech-chip {
+        font-size: 0.75rem;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .project-card {
+        gap: var(--space-md);
+    }
+
+    .project-visual,
+    .project-info {
+        min-width: 0;
+    }
+
+    .project-info h4 {
+        font-size: 1.8rem;
+    }
+
+    .project-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .project-description {
+        font-size: 0.95rem;
+    }
+
+    .project-number,
+    .project-technologies {
+        font-size: 0.8rem;
+    }
+
+    .project-links {
+        gap: var(--space-xs);
+    }
+
+    .project-links a {
+        font-size: 0.9rem;
+    }
+
+    .project-card.reveal .project-visual,
+    .project-card.reveal:nth-child(even) .project-info {
+        transform: translateX(-20px);
+    }
+
+    .project-card.reveal .project-info,
+    .project-card.reveal:nth-child(even) .project-visual {
+        transform: translateX(20px);
+    }
+
+    .project-card.reveal.is-visible .project-visual,
+    .project-card.reveal.is-visible .project-info,
+    .project-card.reveal.is-visible:nth-child(even) .project-visual,
+    .project-card.reveal.is-visible:nth-child(even) .project-info {
+        transform: translateX(0);
+    }
 }
 
 
