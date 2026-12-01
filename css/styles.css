@@ -250,7 +250,7 @@ p {
     align-items: center;
     justify-content: center;
     padding: 10px 20px;
-    border: 1px solid var(--color-cherry);
+    border: 2px solid var(--color-cherry);
     border-radius: var(--border-radius);
     color: var(--color-cherry);
     font-weight: bold;
@@ -259,6 +259,32 @@ p {
 
 .button-secondary:hover {
     background-color: var(--color-peach);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    transition: all 0.3s ease;
+}
+
+.contact-links img {
+    width: 18px;
+    height: 18px;
+}
+
+.contact-links a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgb(from var(--color-cherry) r g b / 15%);
 }
 
 
@@ -777,6 +803,69 @@ p {
 }
 
 
+/* ========= CONTACTO ========= */
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-md);
+    padding: var(--space-xxl) var(--card-padding);
+    border-radius: var(--card-radius);
+
+    background: linear-gradient(
+        135deg,
+        #FADEE6,
+        #FCECE6,
+        var(--color-peach),
+        #FFCCBC
+    );
+
+    background-size: 300% 300%;
+    animation: contact-gradient 12s ease infinite;
+}
+
+.contact-greeting {
+    font-family: var(--font-details);
+    color: var(--color-cherry);
+    font-size: 0.9rem;
+}
+
+.contact-container h2 {
+    font-family: var(--font-headings);
+    font-size: 2.8rem;
+    max-width: 800px;
+}
+
+.contact-description {
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.contact-phrase {
+    font-family: var(--font-details);
+    color: var(--color-cherry);
+    font-size: 0.8rem;
+    
+}
+
+
+
+@keyframes contact-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
 /* ========= ACCESIBILIDAD - ANIMACIONES  ========= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -792,6 +881,20 @@ p {
     }
 
     .project-visual:hover img {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-container {
+        animation: none;
+    }
+
+    .contact-links a {
+        transition: none;
+    }
+
+    .contact-links a:hover {
         transform: none;
     }
 }
