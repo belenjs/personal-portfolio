@@ -924,6 +924,89 @@ p {
     transform: translateY(-5px);
 }
 
+/* ========= ANIMACIONES ========= */
+
+/* ========= ANIMACIONES - PROYECTOS ========= */
+.project-card.reveal .project-visual,
+.project-card.reveal .project-info {
+    opacity: 0;
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+/* Proyectos impares */
+
+.project-card.reveal .project-visual {
+    transform: translateX(-50px);
+}
+
+.project-card.reveal .project-info {
+    transform: translateX(50px);
+}
+
+/* Proyectos pares */
+
+.project-card.reveal:nth-child(even) .project-visual {
+    transform: translateX(50px);
+}
+
+.project-card.reveal:nth-child(even) .project-info {
+    transform: translateX(-50px);
+}
+
+/* Estado visible */
+
+.project-card.reveal.is-visible .project-visual,
+.project-card.reveal.is-visible .project-info {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+
+
+
+/* ========= ANIMACIONES - CONTACTO ========= */
+@keyframes contact-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ========= ANIMACIONES - HERO ========= */
+
+@keyframes gradient-flow {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* ========= ANIMACIONES - MENÚ MÓVIL ========= */
+
+@keyframes menu-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 
 /* ========= MEDIA QUERIES ========= */
 
@@ -983,10 +1066,6 @@ p {
         display: none;
         width: 100%;
         margin-top: var(--space-sm);
-    }
-
-    .top-nav.is-open {
-        display: block;
     }
 
     .nav-links {
@@ -1188,7 +1267,64 @@ p {
         max-width: 100%;
         overflow-wrap: anywhere;
     }
+
+    .project-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-md);
+    }
+
+    .project-card:nth-child(even) .project-visual {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .project-card:nth-child(even) .project-info {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .project-visual,
+    .project-info {
+        min-width: 0;
+    }
+
+    .project-info h4 {
+        font-size: 1.8rem;
+    }
+
+    .project-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .project-number,
+    .project-technologies {
+        font-size: 0.75rem;
+    }
+
+    .project-links {
+        gap: var(--space-xs);
+    }
+
+    .project-links a {
+        font-size: 0.9rem;
+    }
+
+    .project-card.reveal .project-visual,
+    .project-card.reveal .project-info,
+    .project-card.reveal:nth-child(even) .project-visual,
+    .project-card.reveal:nth-child(even) .project-info {
+        transform: translateY(-30px);
+    }
+
+    .project-card.reveal.is-visible .project-visual,
+    .project-card.reveal.is-visible .project-info,
+    .project-card.reveal.is-visible:nth-child(even) .project-visual,
+    .project-card.reveal.is-visible:nth-child(even) .project-info {
+        transform: translateY(0);
+    }
 }
+
+/* ========= MEDIA QUERIES - DISPOSITIVOS TÁCTILES ========= */
 
 @media (hover: none) {
     .skill-card:hover {
@@ -1198,95 +1334,30 @@ p {
     }
 }
 
-@keyframes menu-appear {
-    from {
-        opacity: 0;
-        transform: translateY(-10px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
-
-/* ========= ANIMACIONES ========= */
-
-/* ========= ANIMACIONES - PROYECTOS ========= */
-.project-card.reveal .project-visual,
-.project-card.reveal .project-info {
-    opacity: 0;
-    transition: opacity 0.8s ease,
-                transform 0.8s ease;
-}
-
-/* Proyectos impares */
-
-.project-card.reveal .project-visual {
-    transform: translateX(-50px);
-}
-
-.project-card.reveal .project-info {
-    transform: translateX(50px);
-}
-
-/* Proyectos pares */
-
-.project-card.reveal:nth-child(even) .project-visual {
-    transform: translateX(50px);
-}
-
-.project-card.reveal:nth-child(even) .project-info {
-    transform: translateX(-50px);
-}
-
-/* Estado visible */
-
-.project-card.reveal.is-visible .project-visual,
-.project-card.reveal.is-visible .project-info {
-    opacity: 1;
-    transform: translateX(0);
-}
 
 
 
 
-
-/* ========= ANIMACIONES - CONTACTO ========= */
-@keyframes contact-gradient {
-    0% {
-        background-position: 0% 50%;
-    }
-
-    50% {
-        background-position: 100% 50%;
-    }
-
-    100% {
-        background-position: 0% 50%;
-    }
-}
-
-/* ========= ANIMACIONES - HERO ========= */
-
-@keyframes gradient-flow {
-    0%, 100% {
-        background-position: 0% 50%;
-    }
-
-    50% {
-        background-position: 100% 50%;
-    }
-}
 
 
 /* ========= ACCESIBILIDAD - ANIMACIONES  ========= */
 
 @media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    /* Proyectos */
+
     .project-card.reveal .project-visual,
-    .project-card.reveal .project-info {
+    .project-card.reveal .project-info,
+    .project-card.reveal:nth-child(even) .project-visual,
+    .project-card.reveal:nth-child(even) .project-info,
+    .project-card.reveal.is-visible .project-visual,
+    .project-card.reveal.is-visible .project-info,
+    .project-card.reveal.is-visible:nth-child(even) .project-visual,
+    .project-card.reveal.is-visible:nth-child(even) .project-info {
         opacity: 1;
         transform: none;
         transition: none;
@@ -1300,7 +1371,9 @@ p {
         transform: none;
     }
 
-     .contact-container {
+    /* Contacto */
+
+    .contact-container {
         animation: none;
     }
 
@@ -1312,6 +1385,8 @@ p {
         transform: none;
     }
 
+    /* Hero */
+
     .button-gradient {
         animation: none;
         transition: none;
@@ -1321,7 +1396,19 @@ p {
         transform: none;
     }
 
-     .back-to-top {
+    /* Stack tecnológico */
+
+    .skill-card {
+        transition: none;
+    }
+
+    .skill-card:hover {
+        transform: none;
+    }
+
+    /* Footer */
+
+    .back-to-top {
         transition: none;
     }
 
@@ -1329,7 +1416,19 @@ p {
         transform: none;
     }
 
+    /* Menú móvil */
+
     .top-nav.is-open {
         animation: none;
+    }
+
+    /* Logo */
+
+    .logo-increment {
+        transition: none;
+    }
+
+    .logo:hover .logo-increment {
+        transform: none;
     }
 }
